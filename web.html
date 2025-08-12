@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+.about {
+  background-color: #fef6e4;
+}
+
+.hobby {
+  background-color: #FFB6C1;
+}
+
+.aim {
+  background-color: #f3e5f5;
+}
+.sun-image {
+  width: 120px;
+  height: 120px;
+  display: block;
+  margin: 0 0 1rem;
+  position: relative;
+  top: 0;
+  left: 0;
+}
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: rgb(175,238,238) }
+    header, nav, article, section, aside, footer {
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin-bottom: 10px;
+      background-color: #ffffff;
+    }
+    header {
+      background-color: white;
+      color: white;
+  }
+
+ .header-inner{
+      width:100%;
+      max-width:var(--max-width);
+      display:flex;
+      align-items:center;
+      gap:1rem;
+    }
+
+    h1{
+      margin:0;
+      font-size:1.1rem;
+      letter-spacing:.6px;
+      text-align:center;
+      width:100%;
+    }
+
+    main{
+      max-width:var(--max-width);
+      margin: 1.5rem auto;
+      padding: 0 var(--pad);
+    }
+
+    section{
+      margin-bottom: var(--gap);
+      padding: 1.25rem;
+      border-radius: 10px;
+      background: rgba(250,250,250,1);
+      box-shadow: 0 1px 0 rgba(0,0,0,0.03);
+    }
+
+    .about{
+      text-align:center;
+    }
+
+    .about h2, .hobby h2, .aim h2{
+      margin: 0 0 0.9rem 0;
+      font-size:1.2rem;
+    }
+
+    .avatar{
+      width:170px;
+      height:170px;
+      margin: 0 auto 1rem;
+      border-radius:8px;
+      object-fit:cover;
+      display:block;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+      border: 2px solid rgba(0,0,0,0.04);
+    }
+
+    p{
+      margin: .45rem 0;
+      color:var(--muted);
+    }
+    footer {
+      font-size: 0.9em;
+      color: #555;
+      text-align: center;
+    }
+</style>
+<title> WEBSITE </title>
+</head>
+<body>
+ <header>
+<h1 style="text-align: center; color:black; font-size:30px;">MY WEBSITE</h1>
+ </header>
+ <main>
+<section class="about" id="about">
+      <h2>About Me</h2>
+      <img src="sun.jpg"
+       class="sun-image">
+      <img src="back.jpg" class="avatar">
+
+      <p>I am a passionate and committed student from Tirupati, A.P, currently pursuing my education at Bharath University. My academic focus and extracurricular experiences have helped me develop a well-rounded skill set,and soft skills include Communication,Teamwork,Problem-solving,Time management,Critical thinking,Decision-making,Organizational,stress management,and the ability to adapt quickly to new challenges.
+<p>Throughout my journey, I have engaged in projects, internships, or research, which not only strengthened my knowledge but also enhanced my teamwork, leadership, and problem-solving capabilities. I believe in the power of continuous learning, and I actively seek opportunities to expand my knowledge beyond the classroom through workshops, certifications, volunteering, or clubs.</p>
+<p>Being from my homeplace has shaped my values of resilience, cultural awareness, and community spirit, which I bring into my academic and professional life. At my University, I aim to apply my skills, creativity, and dedication to contribute meaningfully to both academic and extracurricular initiatives, while preparing myself for a career in Tech.</p>
+      <div class="line" style="max-width:85%"></div>
+      <p>I enjoy building things, learning new tech, and solving problems.</p>
+      <div class="line" style="max-width:90%"></div>
+    </section>
+
+      <section class="hobby" id="hobby">
+        <h2 style="text-align: center;">My Hobby</h2>
+        <p>As a student and software developer, I enjoy activities that blend creativity, problem-solving, and continuous learning. In my free time, I work on personal coding projects, explore new programming languages, and experiment with open-source contributions.</p>
+        <P>I have a passion for technology blogs, online coding challenges, and participating in hackathons, which help me stay updated with industry trends.</P>
+        <P>Outside the tech world, I enjoy reading books on innovation and entrepreneurship, playing strategy-based video games, and engaging in photography and design work, which inspire fresh ideas for my projects. I also value physical activities like cycling and fitness to maintain a balanced lifestyle.</P>
+        <div class="line" style="max-width:80%"></div>
+      </section>
+
+      <section class="aim" id="aim">
+        <h2 style="text-align: center;">My Aim</h2>
+        <p>As a student aspiring to build a career in the technology sector, my primary aim is to apply my knowledge of programming, problem-solving, and emerging technologies to create impactful, innovative solutions. My short-term goal is to secure a position in a reputable tech company where I can enhance my skills in software development, data analysis, and system design through real-world projects.</p>
+        <P>In the long term, I aim to grow into a specialist role—such as a software architect, data scientist, or AI engineer—while contributing to projects that drive efficiency, accessibility, and sustainability. My ambition is to become a tech professional who not only excels in technical expertise but also mentors others, stays adaptable in the ever-changing tech landscape, and actively participates in shaping the future of digital innovation.</P>
+
+        <div class="line" style="max-width:65%"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> MIDHUN REDDY</p>
+  </footer>
+</body>
+</html>
